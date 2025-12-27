@@ -5,6 +5,7 @@ STRIDEtastic is an open-source monitoring and observability framework for Meshta
 This Wiki contains step‑by‑step setup instructions, architecture and developer documentation, and operational guidance.
 
 Quick links
+- Feature Overview - Understand what STRIDEtastic is capable of.
 - [Quickstart](https://github.com/0wulf/stridetastic/wiki/Quickstart) — Get a local instance running fast
 - [Configuration](https://github.com/0wulf/stridetastic/wiki/Configuration) — Environment variables and production recommendations
 - Architecture — System components and dataflow
