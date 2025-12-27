@@ -8,7 +8,7 @@ Quick links
 - Feature Overview - Understand what STRIDEtastic is capable of.
 - [Quickstart](https://github.com/0wulf/stridetastic/wiki/Quickstart) — Get a local instance running fast
 - [Configuration](https://github.com/0wulf/stridetastic/wiki/Configuration) — Environment variables and production recommendations
-- Architecture — System components and dataflow
+- [Architecture](https://github.com/0wulf/stridetastic/wiki/Architecture) — System components and dataflow
 - Installation & Local Dev — Developer instructions
 - Using the App — UI walkthrough: dashboard, capture, publishing
 - Capture & PCAP — PCAP storage, rotation, Wireshark integration
